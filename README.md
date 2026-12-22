@@ -1,1 +1,1 @@
-# my_assistant_hw3
+Gojo Satoru assistant. Home work level 2
